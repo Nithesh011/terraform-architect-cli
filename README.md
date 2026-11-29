@@ -2,7 +2,7 @@
 
 An interactive, AI-CLI-native **Terraform Solutions Architect** powered by the official **HashiCorp Terraform MCP Server**.
 
-Describe your cloud infrastructure in plain English inside any AI coding CLI or agentic IDE. The agent guides you through provider selection, region cost/AZ trade-offs, traffic sizing, and remote state setup—grounding every resource schema and provider version in live Terraform Registry documentation before generating a modular, validated codebase.
+Describe your cloud infrastructure in plain English inside any AI coding CLI or agentic IDE. The agent guides you through provider selection, region cost/AZ trade-offs, traffic sizing, and remote state setup grounding every resource schema and provider version in live Terraform Registry documentation before generating a modular, validated codebase.
 
 ## Quick Start
 
